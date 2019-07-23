@@ -7,7 +7,7 @@ After=network-online.target
 [Service]
 Type=simple
 ExecStart=/opt/permanentdetour/permanentdetour $FILE1 $FILE2 $FILE3
-EnvironmentFile=-/etc/sysconfig/permanentdetour
+EnvironmentFile=/etc/sysconfig/permanentdetour
 User=permanentdetour
 Group=permanentdetour
 Restart=on-failure
