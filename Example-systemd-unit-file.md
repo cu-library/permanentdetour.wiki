@@ -5,11 +5,15 @@ Requires=network-online.target
 After=network-online.target
 
 [Service]
+Environment=PERMANENTDETOUR_PRIMO=ocul-crl
+Environment=PERMANENTDETOUR_VID=01OCUL_CRL:CRL_DEFAULT
+Environment="FILES=/opt/permanentdetour/bibids1.csv /opt/permanentdetour/bibids2.csv /opt/permanentdetour/bibids3.csv"
 Type=simple
-ExecStart=/opt/permanentdetour/permanentdetour $FILE1 $FILE2 $FILE3
-EnvironmentFile=/etc/sysconfig/permanentdetour
+ExecStart=/opt/permanentdetour/permanentdetour $FILES
+
 User=permanentdetour
 Group=permanentdetour
+
 Restart=on-failure
 
 # Security hardening.
