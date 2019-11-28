@@ -1,5 +1,6 @@
 If the 'page' parameter used, permanentdetour redirects patrons to a landing page, and passes the final destination url as the url parameter `dest`. Carleton is using the following js snippet on the landing page to create links from that url param:
 
+```html
 <p>
   <a id="omnilink" href="https://ocul-crl.primo.exlibrisgroup.com/discovery/search">Omni Search Interface</a></p>
 </p>
@@ -31,4 +32,4 @@ try {
   console.log(e.message);
 }
 </script>
-
+```
