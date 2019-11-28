@@ -1,4 +1,4 @@
-If the `page` parameter is used, permanentdetour redirects patrons to that landing page, and passes the final destination url as the url parameter `dest`.
+If the `landingpage` parameter is used, permanentdetour redirects patrons to that landing page, and passes the final destination url as the url parameter `dest`.
 
 Carleton is using the following js snippet on the landing page to create links from that url param:
 
